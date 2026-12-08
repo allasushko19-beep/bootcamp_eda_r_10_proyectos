@@ -25,6 +25,7 @@ Cada fila es un condado (437 condados, 437 `PID` distintos) del censo de 2000. L
 |---|---|---|---|
 | `state` | Nominal | Categorías sin orden | Conteos por categoría |
 | `PID` | Nominal | Número que solo identifica el condado; su media no tiene sentido | Solo comprobar que es único |
+| `poptotal` | Razón | Recuento de personas con cero real | Mediana, mínimo y máximo |
 | `popdensity` | Razón | Tiene cero real y permite decir «el doble» | Mediana e IQR (hay muchos atípicos) |
 | `percbelowpoverty` | Razón | 0 % significa ausencia de pobreza | Mediana, media e IQR |
 
@@ -66,4 +67,4 @@ Los gráficos están en la etapa 07 del notebook:
 
 ## 9. Control de versiones
 
-He registrado el trabajo en varios commits: uno por cada etapa del notebook, uno con las decisiones de los gráficos, otro con el rango de población (añadido después al revisar la pregunta directora) y uno final con este informe. En la siguiente iteración calcularía la pobreza ponderada por población.
+He registrado el trabajo en varios commits: uno por cada etapa del notebook, uno con las decisiones de los gráficos, otros dos con la población (el rango en la etapa 06 y su clasificación NOIR en la etapa 03), añadidos después al revisar la pregunta directora, y uno final con este informe. En la siguiente iteración calcularía la pobreza ponderada por población.
